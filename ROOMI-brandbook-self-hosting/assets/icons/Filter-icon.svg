@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 59.04 59.08">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #a7422b;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 5.79px;
+      }
+    </style>
+  </defs>
+  <g id="Filter-icon">
+    <path id="Filter-icon-2" data-name="Filter-icon" class="cls-1" d="M8.68,2.89h41.67c3.2,0,5.79,2.59,5.79,5.79v.4c0,1.31-.45,2.59-1.27,3.61l-18,22.52v20.97l-14.88-6.2v-15.18L4.19,12.82c-.84-1.03-1.29-2.32-1.29-3.65v-.5c0-3.2,2.59-5.79,5.79-5.79Z"/>
+  </g>
+</svg>

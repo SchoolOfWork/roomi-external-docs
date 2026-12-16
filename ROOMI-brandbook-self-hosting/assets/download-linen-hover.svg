@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 59.04 58.58">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: #f3e9de;
+        stroke-linecap: round;
+        stroke-miterlimit: 10;
+        stroke-width: 5.79px;
+      }
+
+      .cls-1, .cls-2 {
+        fill: #f3e9de;
+      }
+
+      .cls-3 {
+        fill: #ba4d0d;
+      }
+    </style>
+  </defs>
+  <g id="Download-icon">
+    <g id="Download-icon-2" data-name="Download-icon">
+      <path class="cls-2" d="M29.8,0h0c-2.14,0-3.87,1.73-3.87,3.87v15.31h7.74V3.87c0-2.14-1.73-3.87-3.87-3.87Z"/>
+      <path class="cls-1" d="M52.84,22.07h-19.17v8.75h3.83c.64,0,1.04.7.71,1.25l-8.11,13.68c-.32.55-1.12.54-1.43-.02l-7.72-13.7c-.31-.55.09-1.23.72-1.23h4.26s0-8.73,0-8.73H6.25c-1.82,0-3.3,1.48-3.31,3.3l-.05,30.31h53.2l.05-30.3c0-1.83-1.48-3.31-3.31-3.31Z"/>
+      <path class="cls-3" d="M21.67,30.81c-.63,0-1.03.68-.72,1.23l7.72,13.7c.31.55,1.11.56,1.43.02l8.11-13.68c.33-.55-.07-1.25-.71-1.25h-3.83v-11.65h-7.74v11.63h-4.26Z"/>
+    </g>
+  </g>
+</svg>

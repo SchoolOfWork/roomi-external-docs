@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 57.53 59.04">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke-linejoin: round;
+        stroke-width: 6.42px;
+      }
+
+      .cls-1, .cls-2 {
+        stroke: #a7422b;
+        stroke-linecap: round;
+      }
+
+      .cls-2 {
+        stroke-miterlimit: 10;
+        stroke-width: 5.79px;
+      }
+
+      .cls-2, .cls-3 {
+        fill: #a7422b;
+      }
+
+      .cls-4 {
+        fill: #f3e9de;
+      }
+    </style>
+  </defs>
+  <g id="Logout-icon">
+    <g id="Upload-icon">
+      <rect class="cls-1" x="33.24" y="28.92" width="8.94" height="1.21"/>
+      <path class="cls-2" d="M31.54,6.25c0-1.82-1.48-3.3-3.3-3.31l-25.35-.05v53.2l25.34.05c1.83,0,3.31-1.48,3.31-3.31V6.25Z"/>
+      <path class="cls-4" d="M12.67,29.53h0c0,2.07,1.68,3.75,3.75,3.75h18.02v-7.49h-18.02c-2.07,0-3.75,1.68-3.75,3.75Z"/>
+      <path class="cls-3" d="M57.11,30.68l-13.7,7.72c-.55.31-1.23-.09-1.23-.72l.02-15.83c0-.64.7-1.04,1.25-.71l13.68,8.11c.55.32.54,1.12-.02,1.43Z"/>
+    </g>
+  </g>
+</svg>

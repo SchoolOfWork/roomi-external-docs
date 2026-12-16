@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54.87 59.05">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #a7422b;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #a7422b;
+        stroke-miterlimit: 10;
+        stroke-width: 5.79px;
+      }
+    </style>
+  </defs>
+  <g id="Home-icon">
+    <g id="Home-icon-2" data-name="Home-icon">
+      <path class="cls-2" d="M2.89,27.9c0-.21.08-.41.22-.57L25.18,3.83c1.29-1.25,3.33-1.25,4.62,0l21.96,23.5c.14.15.22.35.22.56v28.25H2.89v-28.25Z"/>
+      <path class="cls-1" d="M37.59,38.82c-.2-3.86-4.67-6.94-10.15-6.94s-9.95,3.08-10.15,6.94h0v17.33h20.32v-17.33h0Z"/>
+    </g>
+  </g>
+</svg>

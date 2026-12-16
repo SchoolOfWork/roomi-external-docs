@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 58.86 59.06">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        stroke: #a7422b;
+        stroke-width: 5.79px;
+      }
+
+      .cls-1, .cls-3 {
+        fill: none;
+      }
+
+      .cls-2 {
+        fill: #a7422b;
+      }
+
+      .cls-3 {
+        stroke-miterlimit: 10;
+      }
+    </style>
+  </defs>
+  <g id="Learning-icon">
+    <g id="Learning-icon-2" data-name="Learning-icon">
+      <path class="cls-1" d="M32.03,11.46c-2.01-.58-4.14-.89-6.34-.89-12.59,0-22.8,10.21-22.8,22.8s10.21,22.8,22.8,22.8c12.59,0,22.8-10.21,22.8-22.8,0-2.12-.29-4.17-.83-6.11"/>
+      <circle class="cls-3" cx="25.69" cy="33.37" r="1.87"/>
+      <line class="cls-3" x1="25.69" y1="33.13" x2="39.78" y2="19.03"/>
+      <path class="cls-2" d="M40.68,18l-.9-4.21,9.65-10.89.68,1.69c.69,1.73,2.18,3.03,3.99,3.47l1.86.46-10,10.74-5.28-1.26Z"/>
+      <path class="cls-1" d="M27.09,21.75c-1.09-.13-2.21-.11-3.35.08-6.37,1.08-10.67,7.12-9.59,13.49s7.12,10.67,13.49,9.59c4.19-.71,7.48-3.56,8.94-7.25.76-1.92,1.02-4.06.65-6.24"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36.2 27.84">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #a7422b;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3.8px;
+      }
+    </style>
+  </defs>
+  <g id="Arrows-icon">
+    <g id="Arrows-icon-2" data-name="Arrows-icon">
+      <polyline class="cls-1" points="19.4 2.89 33.3 14.19 19.38 24.95"/>
+      <polyline class="cls-1" points="2.92 2.89 16.82 14.19 2.89 24.95"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+ROOMI Brandbook — zelf hosten
+
+1. Pak dit ZIP-bestand uit.
+2. Upload index.html, styles.css, app.js en de volledige map assets/ naar de documentroot van je eigen domein of subdomein (bijvoorbeeld public_html).
+3. Open je URL. Er is geen build, Node.js, database of andere server-side applicatie nodig.
+
+De site gebruikt absolute paden vanaf de documentroot (/assets/ enz.). Wil je hem onder een submap hosten, pas dan de lokale paden aan of configureer je webserver zodat deze bestanden vanaf de root bereikbaar zijn.
+Gebruik HTTPS voor de kopieerfunctie en veilige toegang.
+De GitHub-downloadlinks en de links naar Adobe Fonts en Google Fonts blijven ongewijzigd. De afzonderlijke SVG-downloads gebruiken een lokale reserveversie wanneer GitHub niet bereikbaar is.
+De oude brandbook-pdf is niet opgenomen: de navigatieknop werd verwijderd.
+Inter-lettertypes zijn lokaal inbegrepen, met hun licentiebestand.
+De toegangsbeperking van de ChatGPT-hosting wordt niet meegenomen. Regel indien nodig zelf authenticatie of toegangsbeperking op je server voordat je de site online zet.
