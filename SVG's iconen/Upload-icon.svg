@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 59.04 58.27">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #a7422b;
+      }
+
+      .cls-2 {
+        fill: #a7422b;
+        stroke: #a7422b;
+        stroke-linecap: round;
+        stroke-miterlimit: 10;
+        stroke-width: 5.79px;
+      }
+
+      .cls-3 {
+        fill: #f3e9de;
+      }
+    </style>
+  </defs>
+  <g id="Upload-icon">
+    <g id="Upload-icon-2" data-name="Upload-icon">
+      <path class="cls-2" d="M52.84,25.9c1.83,0,3.31,1.48,3.31,3.31l-.05,26.16H2.9l.05-26.17c0-1.82,1.48-3.3,3.31-3.3h46.58Z"/>
+      <path class="cls-1" d="M37.35,15.35c.63,0,1.03-.68.72-1.23L30.35.42c-.31-.55-1.11-.56-1.43-.02l-8.11,13.68c-.33.55.07,1.25.71,1.25h3.83v7.67h7.74v-7.65h4.26Z"/>
+      <path class="cls-3" d="M29.21,46.16h0c2.14,0,3.87-1.73,3.87-3.87v-19.29h-7.74v19.29c0,2.14,1.73,3.87,3.87,3.87Z"/>
+    </g>
+  </g>
+</svg>

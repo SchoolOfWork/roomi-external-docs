@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41.89 58.08">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        stroke: #a7422b;
+        stroke-miterlimit: 10;
+        stroke-width: 5.79px;
+      }
+
+      .cls-1, .cls-3 {
+        fill: none;
+        stroke-linecap: round;
+      }
+
+      .cls-2 {
+        fill: #a7422b;
+      }
+
+      .cls-3 {
+        stroke: #f3e9de;
+        stroke-linejoin: round;
+        stroke-width: 3.31px;
+      }
+    </style>
+  </defs>
+  <g id="Recorder-icon">
+    <g id="Recorder-icon-2" data-name="Recorder-icon">
+      <g>
+        <line class="cls-1" x1="2.89" y1="55.19" x2="38.99" y2="55.19"/>
+        <line class="cls-1" x1="20.94" y1="55.19" x2="20.94" y2="44.74"/>
+        <path class="cls-1" d="M3.06,25.71c0,12.24,6.86,18.95,17.88,18.95s17.88-6.71,17.88-18.95"/>
+      </g>
+      <path class="cls-2" d="M20.94,2.89c-4.83,0-8.75,4.57-8.75,10.21v11.86c0,5.64,3.92,10.21,8.75,10.21s8.75-4.57,8.75-10.21v-11.86c0-5.64-3.92-10.21-8.75-10.21Z"/>
+      <polyline class="cls-3" points="2.89 18.3 14.26 18.3 16.87 15.2 20.31 25.61 24.26 11.55 27.63 17.79 38.99 17.79"/>
+    </g>
+  </g>
+</svg>

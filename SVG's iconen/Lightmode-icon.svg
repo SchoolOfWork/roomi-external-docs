@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 59.06 58.85">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #a7422b;
+      }
+
+      .cls-2 {
+        stroke-linejoin: round;
+      }
+
+      .cls-2, .cls-3 {
+        fill: none;
+        stroke: #a7422b;
+        stroke-linecap: round;
+        stroke-width: 5.79px;
+      }
+
+      .cls-3 {
+        stroke-miterlimit: 10;
+      }
+    </style>
+  </defs>
+  <g id="Lightmode-icon">
+    <g id="Lightmode-icon-2" data-name="Lightmode-icon">
+      <rect class="cls-2" x="2.89" y="2.89" width="53.27" height="53.07" rx="8" ry="8"/>
+      <circle class="cls-1" cx="29.53" cy="29.43" r="11.83"/>
+      <line class="cls-3" x1="29.51" y1="12.52" x2="29.55" y2="46.33"/>
+      <line class="cls-3" x1="45.56" y1="24.12" x2="13.46" y2="34.74"/>
+      <line class="cls-3" x1="39" y1="43.42" x2="20.09" y2="15.4"/>
+      <line class="cls-3" x1="39.28" y1="15.36" x2="19.74" y2="42.94"/>
+      <line class="cls-3" x1="45.06" y1="34.72" x2="12.95" y2="24.13"/>
+    </g>
+  </g>
+</svg>

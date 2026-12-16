@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 59.06 58.85">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #a7422b;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #a7422b;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 5.79px;
+      }
+    </style>
+  </defs>
+  <g id="Darkmode-icon">
+    <g id="Darkmode-icon-2" data-name="Darkmode-icon">
+      <rect class="cls-2" x="2.89" y="2.89" width="53.27" height="53.07" rx="8" ry="8"/>
+      <path class="cls-1" d="M38.33,42.95c-7.28,0-13.12-6.13-12.65-13.5.4-6.3,5.51-11.42,11.81-11.83,2.7-.18,5.23.5,7.36,1.78.38.23.81-.25.54-.6-3.42-4.57-9-7.43-15.22-7.09-9.07.5-16.38,7.95-16.73,17.03-.39,10.12,7.7,18.44,17.74,18.44,4.31,0,8.26-1.54,11.34-4.1.35-.29.05-.85-.39-.71-1.2.38-2.47.58-3.8.58Z"/>
+    </g>
+  </g>
+</svg>
